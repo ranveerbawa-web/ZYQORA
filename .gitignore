@@ -70,6 +70,7 @@ app/src/main/cpp/SecretsBridge_generated.h
 # Addon service & credentials (never commit)
 lastwave-addon-service/
 *.zip
+!zyqora/zyqora-original.zip
 credentials_backup*
 
 # Isolated git worktrees (never commit their contents)
